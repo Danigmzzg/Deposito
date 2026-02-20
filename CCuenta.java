@@ -76,3 +76,4 @@ public class CCuenta {
     public double getTipoInteres() { return tipoInteres; }
     public void setTipoInteres(double tipoInteres) { this.tipoInteres = tipoInteres; }
 }
+// Cambio para commit 2
